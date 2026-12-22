@@ -135,6 +135,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .project-meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin-bottom:6px;font-size:13px;line-height:1.5}
 .project-meta .project-date{color:var(--ink);font-weight:700;white-space:nowrap}
 @media(max-width:740px){.project-meta{font-size:12px;gap:3px 9px}}
+
+/* Academic details, eligibility and credentials. */
+.credentials-section{margin-top:12px}
+.credential-list{padding:2px 0 24px}
+.credential-row{display:grid;grid-template-columns:190px minmax(0,1fr);align-items:start;column-gap:28px;padding:20px 0;border-bottom:1px solid var(--line)}
+.credential-row:last-child{border-bottom:0}
+.credential-date{color:var(--muted);font-size:15px;font-weight:600;line-height:1.55}
+.credential-content strong{display:block;color:var(--ink);font-size:18px;font-weight:650;line-height:1.45;margin-bottom:3px}
+.credential-detail{font-size:16px;color:var(--muted);line-height:1.62}
+.credential-detail.gpa{margin-top:4px}
+@media(max-width:740px){nav a.credentials-nav{display:none}.credential-row{grid-template-columns:minmax(0,1fr);gap:5px;padding:15px 0}.credential-date{font-size:13px}.credential-content strong{font-size:17px}.credential-detail{font-size:14px}}
 </style>
 </head>
 <body id="top">
@@ -144,6 +155,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <nav aria-label="Main navigation">
 <a class="about-nav" href="#about"><span data-lang="en">About</span><span data-lang="ko" hidden>소개</span></a>
 <a href="#projects"><span data-lang="en">Projects</span><span data-lang="ko" hidden>프로젝트</span></a>
+<a class="credentials-nav" href="#awards"><span data-lang="en">Awards</span><span data-lang="ko" hidden>수상</span></a>
+<a class="credentials-nav" href="#skills"><span data-lang="en">Skills</span><span data-lang="ko" hidden>기술</span></a>
 <a class="edu-nav" href="#education"><span data-lang="en">Education</span><span data-lang="ko" hidden>학력</span></a>
 <div class="lang-switch" aria-label="Language"><button type="button" data-set-lang="en" aria-pressed="true">EN</button><button type="button" data-set-lang="ko" aria-pressed="false">KO</button></div>
 </nav>
@@ -220,10 +233,9 @@ out = tool.execute(JSON.parse(call.function.arguments || &quot;{}&quot;));</code
 </div></details>
 </article>
 </section>
-<section id="education"><div class="section-head"><h2><span data-lang="en">Education</span><span data-lang="ko" hidden>학력</span></h2></div><div class="education">
-<div class="edu-item"><b><span data-lang="en">Applied Artificial Intelligence</span><span data-lang="ko" hidden>응용인공지능학과</span></b><span data-lang="en">Sungkyunkwan University · School of AI Convergence</span><span data-lang="ko" hidden>성균관대학교 · AI융합대학</span></div>
-
-</div></section>
+<section id="awards" class="credentials-section"><div class="section-head"><h2><span data-lang="en">Awards</span><span data-lang="ko" hidden>수상</span></h2></div><div class="credential-list"><div class="credential-row"><div class="credential-date"><span data-lang="en">Fall 2025 · Spring 2026</span><span data-lang="ko" hidden>2025년 2학기 · 2026년 1학기</span></div><div class="credential-content"><strong><span data-lang="en">Dean’s List Award (2 times)</span><span data-lang="ko" hidden>Dean’s List Award (2회 수상)</span></strong><div class="credential-detail"><span data-lang="en">Sungkyunkwan University · College of Computing and Informatics</span><span data-lang="ko" hidden>성균관대학교 · College of Computing and Informatics</span></div></div></div></div></section>
+<section id="skills" class="credentials-section"><div class="section-head"><h2><span data-lang="en">Skills &amp; Certifications</span><span data-lang="ko" hidden>기술 및 자격증</span></h2></div><div class="credential-list"><div class="credential-row"><div class="credential-date"><span data-lang="en">Languages</span><span data-lang="ko" hidden>프로그래밍 언어</span></div><div class="credential-content"><strong>Python, JavaScript, SQL</strong><div class="credential-detail">scikit-learn, LightGBM, XGBoost, Streamlit, Node.js, SQLite</div></div></div><div class="credential-row"><div class="credential-date"><span data-lang="en">Certification</span><span data-lang="ko" hidden>자격증</span></div><div class="credential-content"><strong><span data-lang="en">ADsP — Advanced Data Analytics Semi-Professional</span><span data-lang="ko" hidden>ADsP — 데이터분석 준전문가</span></strong><div class="credential-detail"><span data-lang="en">Korea Data Agency · national certificate</span><span data-lang="ko" hidden>한국데이터산업진흥원 · 국가공인 자격</span></div></div></div></div></section>
+<section id="education" class="credentials-section"><div class="section-head"><h2><span data-lang="en">Education</span><span data-lang="ko" hidden>학력</span></h2></div><div class="credential-list"><div class="credential-row"><div class="credential-date"><span data-lang="en">2025 – Present</span><span data-lang="ko" hidden>2025년 – 현재</span></div><div class="credential-content"><strong><span data-lang="en">Sungkyunkwan University, Seoul</span><span data-lang="ko" hidden>성균관대학교, 서울</span></strong><div class="credential-detail"><span data-lang="en">B.S. candidate, School of AI Convergence · Applied Artificial Intelligence major (글로벌융합학부 인공지능융합전공)</span><span data-lang="ko" hidden>글로벌융합학부 인공지능융합전공 · 학사과정</span></div><div class="credential-detail gpa"><span data-lang="en">GPA 4.50 / 4.50</span><span data-lang="ko" hidden>학점 4.50 / 4.50</span></div></div></div></div></section>
 </main>
 <footer><div class="wrap"><span>© 2026 Jiwon Yoo</span><a href="#top"><span data-lang="en">Back to top ↑</span><span data-lang="ko" hidden>맨 위로 ↑</span></a></div></footer>
 <dialog id="pill-demo-dialog" aria-labelledby="demo-title"><div class="demo-toolbar"><div><b id="demo-title">I PILL U · <span data-lang="en">Offline demo</span><span data-lang="ko" hidden>오프라인 데모</span></b><small><span data-lang="en">Fictional records · No API or personal data</span><span data-lang="ko" hidden>가상 기록 · 실제 API 및 개인정보 없음</span></small></div><button type="button" class="btn" id="close-pill-demo"><span data-lang="en">Close ✕</span><span data-lang="ko" hidden>닫기 ✕</span></button></div><iframe class="demo-frame" id="pill-demo-frame" sandbox="allow-scripts" title="Interactive I PILL U demonstration"></iframe></dialog>
