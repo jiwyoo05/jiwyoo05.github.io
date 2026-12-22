@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Jiwon Yoo — Undergraduate student in artificial intelligence and statistics. Selected AI projects and technical experience.">
+<meta name="description" content="Jiwon Yoo — Undergraduate student in Applied Artificial Intelligence at Sungkyunkwan University. Selected AI projects and technical experience.">
 <meta name="theme-color" content="#f6f7f5">
-<title>Jiwon Yoo | AI & Statistics</title>
+<title>Jiwon Yoo | Applied Artificial Intelligence</title>
 <style>
 :root{--bg:#fff;--paper:#fff;--ink:#242b35;--muted:#646f7d;--accent:#285585;--line:#e2e7eb;--soft:#f2f5f8;--max:1000px}
 *{box-sizing:border-box}
@@ -122,6 +122,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 @media(min-width:481px) and (max-width:740px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,29%);grid-template-rows:auto 1fr;column-gap:22px;row-gap:0}.hero-copy{margin-top:0}}
 @media(max-width:480px){.hero{grid-template-columns:minmax(0,1fr) 124px}}
 @media(max-width:350px){.hero{grid-template-columns:minmax(0,1fr) 98px}}
+
+/* Readable introduction on both desktop and mobile. */
+.hero .intro{font-size:19.5px;line-height:1.65;letter-spacing:-.012em}
+.hero .intro strong{font-weight:680;color:var(--ink)}
+.hero .eyebrow{font-size:17px}
+@media(min-width:741px){.hero h1{font-size:clamp(50px,5vw,62px)}.hero .kname{font-size:19px}}
+@media(max-width:740px){.hero .intro{font-size:17px;line-height:1.7}.hero .eyebrow{font-size:14px}}
+@media(max-width:480px){.hero .intro{font-size:16.5px}.hero .eyebrow{font-size:12px}}
 </style>
 </head>
 <body id="top">
@@ -137,9 +145,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 </div></header>
 <main class="wrap" id="main">
 <section class="hero" id="about">
-<div class="hero-name"><h1>Jiwon Yoo <span class="kname">유지원</span></h1><p class="eyebrow"><span data-lang="en">Undergraduate · Artificial Intelligence & Statistics</span><span data-lang="ko" hidden>학부생 · 인공지능학 & 통계학</span></p></div>
-<div class="hero-copy"><p class="intro" data-lang="en">I am an undergraduate student majoring in Artificial Intelligence and double majoring in Statistics. My project experience spans recommender systems, applied machine learning, and AI-based decision support. I enjoy turning data-driven ideas into practical prototypes and evaluating their performance and limitations.</p>
-<p class="intro" data-lang="ko" hidden>인공지능학을 주전공하고 통계학을 복수전공하는 학부생입니다. 추천 시스템, 응용 머신러닝, AI 기반 의사결정 지원 프로젝트를 진행했습니다. 데이터에 기반한 아이디어를 프로토타입으로 구현하고 성능과 한계를 분석하는 데 관심이 있습니다.</p>
+<div class="hero-name"><h1>Jiwon Yoo <span class="kname">유지원</span></h1><p class="eyebrow"><span data-lang="en">Sungkyunkwan University (SKKU)</span><span data-lang="ko" hidden>성균관대학교</span></p></div>
+<div class="hero-copy"><p class="intro" data-lang="en">I'm an undergraduate in <strong>Applied Artificial Intelligence</strong> at <strong>Sungkyunkwan University</strong> (SKKU), School of AI Convergence.</p>
+<p class="intro" data-lang="ko" hidden><strong>성균관대학교</strong>(SKKU) AI융합대학 <strong>응용인공지능학과</strong> 학부생입니다.</p>
 <aside class="focus">
 <h2><span data-lang="en">Project areas</span><span data-lang="ko" hidden>프로젝트 분야</span></h2>
 <ul><li><span data-lang="en">Recommender Systems</span><span data-lang="ko" hidden>추천 시스템</span></li><li><span data-lang="en">Applied Machine Learning</span><span data-lang="ko" hidden>응용 머신러닝</span></li><li><span data-lang="en">AI for Decision Support</span><span data-lang="ko" hidden>AI 의사결정 지원</span></li></ul>
@@ -208,8 +216,8 @@ out = tool.execute(JSON.parse(call.function.arguments || &quot;{}&quot;));</code
 </article>
 </section>
 <section id="education"><div class="section-head"><h2><span data-lang="en">Education</span><span data-lang="ko" hidden>학력</span></h2></div><div class="education">
-<div class="edu-item"><b><span data-lang="en">Artificial Intelligence</span><span data-lang="ko" hidden>인공지능학</span></b><span data-lang="en">Undergraduate · Primary major</span><span data-lang="ko" hidden>학부 · 주전공</span></div>
-<div class="edu-item"><b><span data-lang="en">Statistics</span><span data-lang="ko" hidden>통계학</span></b><span data-lang="en">Undergraduate · Double major</span><span data-lang="ko" hidden>학부 · 복수전공</span></div>
+<div class="edu-item"><b><span data-lang="en">Applied Artificial Intelligence</span><span data-lang="ko" hidden>응용인공지능학과</span></b><span data-lang="en">Sungkyunkwan University · School of AI Convergence</span><span data-lang="ko" hidden>성균관대학교 · AI융합대학</span></div>
+
 </div></section>
 </main>
 <footer><div class="wrap"><span>© 2026 Jiwon Yoo</span><a href="#top"><span data-lang="en">Back to top ↑</span><span data-lang="ko" hidden>맨 위로 ↑</span></a></div></footer>
