@@ -132,10 +132,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 @media(max-width:480px){.hero .intro{font-size:16.5px}.hero .eyebrow{font-size:12px}}
 
 /* Event metadata above the I PILL U project title. */
-.hackathon-meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin-bottom:6px;font-size:13px;line-height:1.5}
-.hackathon-meta .project-date{color:var(--ink);font-weight:700;white-space:nowrap}
-.hackathon-meta .award{background:#f7e6a2;color:#493c1a;padding:2px 7px;border-radius:2px;font-weight:650;white-space:nowrap}
-@media(max-width:740px){.hackathon-meta{font-size:12px;gap:3px 9px}}
+.project-meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin-bottom:6px;font-size:13px;line-height:1.5}
+.project-meta .project-date{color:var(--ink);font-weight:700;white-space:nowrap}
+@media(max-width:740px){.project-meta{font-size:12px;gap:3px 9px}}
 </style>
 </head>
 <body id="top">
@@ -166,7 +165,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <article class="project" id="wefun">
 <div class="project-top">
 <div>
-<div class="project-type"><span data-lang="en">Recommendation competition · Wefun</span><span data-lang="ko" hidden>추천 시스템 경진대회 · Wefun</span></div>
+<div class="project-type project-meta"><span class="project-date" data-lang="en">Nov – Dec 2026</span><span class="project-date" data-lang="ko" hidden>2026년 11–12월</span><span data-lang="en">Industry Collaboration · brAIn × wefun</span><span data-lang="ko" hidden>산학협력 · brAIn × wefun</span></div>
 <h3>Wefun Recommendation System</h3>
 <p data-lang="en">Predicting product assortments for office snack deliveries using historical delivery records, product associations, and company preferences — including a cold-start setting for new locations.</p>
 <p data-lang="ko" hidden>과거 납품 이력과 상품 간 연관성, 기업별 선호 정보를 활용해 사무실 간식 배송 상품 구성을 예측했습니다. 신규 지점의 첫 배송 추천까지 두 가지 문제를 다뤘습니다.</p>
@@ -189,7 +188,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 </div></details>
 </article>
 <article class="project" id="ipillu">
-<div class="project-top"><div><div class="project-type hackathon-meta"><span class="project-date" data-lang="en">Oct – Nov 2026</span><span class="project-date" data-lang="ko" hidden>2026년 10–11월</span><span data-lang="en">2026 AI+X Hackathon (SKKU × ACRYL)</span><span data-lang="ko" hidden>2026 AI+X 해커톤 (성균관대 × 아크릴)</span></div>
+<div class="project-top"><div><div class="project-type project-meta"><span class="project-date" data-lang="en">Oct – Nov 2026</span><span class="project-date" data-lang="ko" hidden>2026년 10–11월</span><span data-lang="en">2026 AI+X Hackathon (SKKU × ACRYL)</span><span data-lang="ko" hidden>2026 AI+X 해커톤 (성균관대 × 아크릴)</span></div>
 <h3>I PILL U</h3>
 <p data-lang="en">A full-stack conversational medication-tracking prototype that turns conversations into structured medication and symptom records. Gemini generates language while application code handles record changes, checklist tracking and DUR sample lookups.</p>
 <p data-lang="ko" hidden>대화를 구조화된 복약·증상 기록으로 연결하는 풀스택 AI 복약 관리 프로토타입입니다. Gemini는 자연어 응답을 생성하고, 실제 기록 변경·체크리스트 추적·DUR 표본 대조는 코드가 처리하도록 분리했습니다.</p>
@@ -208,7 +207,7 @@ out = tool.execute(JSON.parse(call.function.arguments || &quot;{}&quot;));</code
 </div></details>
 </article>
 <article class="project" id="landfit">
-<div class="project-top"><div><div class="project-type"><span data-lang="en">Team project · University coursework</span><span data-lang="ko" hidden>팀 프로젝트 · 대학 수업 프로젝트</span></div>
+<div class="project-top"><div><div class="project-type project-meta"><span class="project-date" data-lang="en">May 2026</span><span class="project-date" data-lang="ko" hidden>2026년 5월</span><span data-lang="en">Course project · Introduction to Artificial Intelligence</span><span data-lang="ko" hidden>수업 프로젝트 · 인공지능개론</span></div>
 <h3>Landfit AI</h3>
 <p data-lang="en">A map-based spatial decision-support prototype that recommends public uses for idle or underutilized land, combining parcel features, classification, regulatory-risk scoring, and interactive visualization.</p>
 <p data-lang="ko" hidden>유휴·저활용 부지의 공공 활용 방안을 제안하는 지도 기반 공간 의사결정 지원 프로토타입입니다. 필지 특성, 분류 모델, 규제 위험 점수화 및 지도 시각화를 결합했습니다.</p>
